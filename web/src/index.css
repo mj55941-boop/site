@@ -125,164 +125,232 @@
     color: #f6f0e4;
   }
 
+  .intro-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    background: #252525;
+  }
+  .intro-backdrop canvas,
+  .intro-backdrop img {
+    display: block;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+  .intro-scrim {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(120% 90% at 50% 18%, rgba(6, 8, 12, 0.05) 0%, rgba(6, 8, 12, 0.42) 78%),
+      linear-gradient(to bottom, rgba(6, 8, 12, 0.55) 0%, rgba(6, 8, 12, 0.02) 34%, rgba(6, 8, 12, 0.68) 100%);
+  }
+  .intro-veil {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: #050e1f;
+    transition: opacity 0.15s linear;
+  }
+
+  .intro-topbar {
+    position: fixed;
+    inset-inline: 0;
+    top: 0;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: max(15px, calc(2.5px + 1.95313vw)) max(15px, calc(2.5px + 1.95313vw));
+    pointer-events: none;
+  }
+  .intro-topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    pointer-events: auto;
+  }
+  .intro-topbar-spacer {
+    width: 5.1rem;
+  }
   .intro-brand {
     font-family: 'Noto Naskh Arabic Variable', 'Vazirmatn Variable', serif;
-    font-size: 1.0625rem;
-    letter-spacing: 0.02em;
-    color: #f6f0e4;
+    font-size: 1.1rem;
+    letter-spacing: 0.03em;
+    color: #fdfbf6;
     text-shadow: 0 1px 18px rgba(0, 0, 0, 0.45);
   }
-
-  .intro-skip {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
+  .intro-icon-button {
+    display: grid;
+    place-items: center;
+    height: 2.3rem;
+    width: 2.3rem;
     border-radius: 999px;
-    border: 1px solid rgba(246, 206, 160, 0.45);
-    background: rgba(37, 37, 37, 0.35);
-    padding: 0.4rem 0.8rem;
-    font-size: 12px;
-    font-weight: 600;
-    color: #f6cea0;
-    backdrop-filter: blur(6px);
-    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    border: 1px solid rgba(246, 240, 228, 0.55);
+    background: rgba(18, 20, 24, 0.28);
+    color: #fdfbf6;
+    transition: border-color 0.25s ease, color 0.25s ease;
   }
-  .intro-skip:hover {
-    background: #f6cea0;
+  .intro-icon-button:hover {
     border-color: #f6cea0;
-    color: #252525;
+    color: #f6cea0;
   }
 
-  .intro-screen {
+  .intro-stage {
     position: absolute;
     inset: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 5vh 12.5% 0;
+    padding: 6vh 6vw 0;
     text-align: center;
     pointer-events: none;
+    transition: opacity 0.3s linear;
   }
-  @media (max-width: 640px) {
-    .intro-screen {
-      padding: 5vh 6vw 0;
-    }
-  }
-  .intro-screen > * {
+  .intro-stage > * {
     pointer-events: auto;
   }
-
   .intro-line {
-    max-width: 44em;
+    max-width: min(21em, 82vw);
     font-family: 'Noto Naskh Arabic Variable', 'Vazirmatn Variable', serif;
-    font-size: clamp(1.4rem, 2.34vw + 0.9rem, 3.6rem);
-    line-height: 1.4;
-    color: #fff;
-    text-align: center;
-    text-shadow: 0 2px 36px rgba(16, 13, 10, 0.6);
-    transition: opacity 0.25s linear;
+    font-size: clamp(1.05rem, 0.7vw + 0.85rem, 1.45rem);
+    line-height: 1.78;
+    color: #fdfbf6;
+    text-shadow: 0 2px 30px rgba(6, 8, 12, 0.8);
+    transition: transform 0.35s ease;
   }
 
-  .intro-kicker {
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    color: #f6cea0;
+  .intro-presents {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.9rem;
+  }
+  .intro-presents-label {
+    font-family: 'Noto Naskh Arabic Variable', 'Vazirmatn Variable', serif;
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+    color: #f6f0e4;
+    text-shadow: 0 2px 26px rgba(6, 8, 12, 0.8);
   }
 
-  .intro-title {
+  .intro-lockup {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+  }
+  .intro-wordmark {
     font-family: 'Noto Naskh Arabic Variable', 'Vazirmatn Variable', serif;
     font-weight: 700;
-    font-size: clamp(3.2rem, 10vw, 9rem);
-    line-height: 1.05;
-    color: #f6f0e4;
-    text-shadow: 0 6px 60px rgba(16, 13, 10, 0.65);
-  }
-
-  .intro-subtitle {
-    margin-top: 0.35em;
-    font-family: 'Noto Naskh Arabic Variable', 'Vazirmatn Variable', serif;
-    font-size: clamp(1rem, 1.5vw + 0.4rem, 1.6rem);
-    letter-spacing: 0.02em;
+    font-size: clamp(2.9rem, 8vw, 5.2rem);
+    line-height: 1.06;
     color: #f6cea0;
+  }
+  .intro-wordmark-suffix {
+    margin-top: 0.25em;
+    font-family: 'Noto Naskh Arabic Variable', 'Vazirmatn Variable', serif;
+    font-size: clamp(1.05rem, 2vw, 1.7rem);
+    letter-spacing: 0.18em;
+    color: rgba(246, 206, 160, 0.92);
+  }
+  @supports (-webkit-background-clip: text) {
+    .intro-wordmark,
+    .intro-wordmark-suffix {
+      background-image: linear-gradient(60deg, rgba(246, 206, 160, 0.5), rgba(246, 206, 160, 0.5) 33.333%, #f6cea0 33.333%, #f6cea0 66.666%, rgba(246, 206, 160, 0.5) 0);
+      background-repeat: no-repeat;
+      background-size: calc(300% + 4em) 100%;
+      background-position: 100% 0;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+      animation: intro-sweep 12s linear infinite;
+    }
   }
 
   .intro-enter {
-    display: inline-flex;
-    height: 5.4rem;
-    width: 5.4rem;
-    align-items: center;
-    justify-content: center;
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    height: 4.4em;
+    width: 4.4em;
+    margin-top: 2.3em;
+    overflow: hidden;
     border-radius: 999px;
-    border: 1px solid rgba(246, 206, 160, 0.6);
+    border: 1px solid rgba(246, 206, 160, 0.7);
     color: #f6cea0;
-    font-size: 1.0625rem;
-    font-weight: 600;
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.3s cubic-bezier(0.455, 0.03, 0.515, 0.955);
+  }
+  .intro-enter::before {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    height: 105%;
+    width: 105%;
+    border-radius: 999px;
+    background: #fff;
+    transform: translate(-50%) scale(0.6, 0.4);
+    transform-origin: 50% 0;
+    transition: transform 0.3s cubic-bezier(0.55, 0.085, 0.68, 0.53);
   }
   .intro-enter:hover {
-    background: #f6cea0;
-    border-color: #f6cea0;
-    color: #252525;
+    color: #79644b;
   }
-
-  .intro-rail {
-    position: fixed;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: auto;
-    z-index: 30;
-    width: 3px;
-    background: rgba(255, 255, 255, 0.3);
-  }
-  .intro-rail > span {
-    display: block;
-    height: 100%;
-    width: 100%;
-    border-radius: 0 0 2px 2px;
-    background: #f6cea0;
-    transform-origin: center top;
-    transition: transform 0.2s linear;
+  .intro-enter:hover::before {
+    transform: translate(-50%, calc(-50% - 2.2em)) scale(1);
+    transition-duration: 0.45s;
+    transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
   }
 
   .intro-indicator {
     position: absolute;
     left: 50%;
-    bottom: max(1.75rem, 4vh);
+    bottom: max(80px, calc(60px + 3.125vw));
     display: flex;
     transform: translateX(-50%);
     flex-direction: column;
     align-items: center;
-    gap: 0.6rem;
-    transition: opacity 0.4s ease;
+    gap: 0.55rem;
+    border: 0;
+    background: none;
+    color: inherit;
+    transition: opacity 0.3s linear;
   }
   .intro-indicator-ring {
-    display: flex;
-    height: 4.5rem;
-    width: 4.5rem;
-    align-items: center;
-    justify-content: center;
+    position: relative;
+    display: grid;
+    place-items: center;
+    height: 4.4rem;
+    width: 4.4rem;
     border-radius: 999px;
-    border: 1px solid rgba(246, 206, 160, 0.55);
-    color: #fff;
+    border: 1px solid rgba(246, 206, 160, 0.5);
+    color: #fdfbf6;
   }
   .intro-indicator-arrow {
     animation: intro-arrow 1.8s ease-in-out infinite;
   }
   .intro-indicator-label {
-    font-size: 13px;
-    color: rgba(246, 206, 160, 0.85);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: rgba(246, 240, 228, 0.8);
   }
 
   .intro-enter-hint {
     position: absolute;
     left: 1rem;
     right: 1rem;
-    bottom: max(1.25rem, 3vh);
+    bottom: max(20px, calc(10px + 1.5625vw));
     text-align: center;
     font-size: 12.5px;
-    color: rgba(246, 206, 160, 0.8);
+    letter-spacing: 0.06em;
+    color: rgba(246, 240, 228, 0.82);
     transition: opacity 0.4s ease;
   }
 
@@ -290,16 +358,22 @@
     position: fixed;
     inset: 0;
     z-index: 40;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    display: grid;
+    place-items: center;
+    align-content: center;
+    gap: 0.4rem;
     background: #252525;
-    transition: opacity 0.4s ease;
+    transition: opacity 0.6s ease;
   }
-  .intro-loader.is-leaving {
-    opacity: 0;
-    pointer-events: none;
+  .intro-loader-mark {
+    font-family: 'Noto Naskh Arabic Variable', 'Vazirmatn Variable', serif;
+    font-size: clamp(1.6rem, 5vw, 2.6rem);
+    color: #f6cea0;
+  }
+  .intro-loader-note {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: rgba(246, 240, 228, 0.7);
   }
 }
 
@@ -307,6 +381,13 @@
   0%, 100% { transform: translateY(-3px); opacity: 0.65; }
   50% { transform: translateY(4px); opacity: 1; }
 }
+
+@keyframes intro-sweep {
+  0% { background-position: 100% 0; }
+  60% { background-position: 0 0; }
+  100% { background-position: 0 0; }
+}
+
 
 @layer utilities {
   .text-balance {

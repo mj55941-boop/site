@@ -1,46 +1,57 @@
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ArrowDown, ArrowLeft, X } from 'lucide-react';
-import { GateCanvas } from '../components/art/GateCanvas';
+import { Volume2, VolumeX, X } from 'lucide-react';
+import { GateBackdrop } from '../components/intro/GateBackdrop';
+import { ScrollRing } from '../components/intro/ScrollRing';
 import { useReducedMotion } from '../lib/hooks';
-import { PersepolisScene, WingedDivider } from '../components/art/Art';
 import { Seo } from '../components/Seo';
 
-/* Persian opening narrative, mirroring the reference sequence:
-   three lines, the presenting mark, then the wordmark and the enter control. */
-const SCREENS = [
+/* The opening follows the reference sequence: three narrative lines over the
+   gate, the presenting mark, the wordmark with its enter control, then a
+   scroll-driven approach to the gate that hands over to the site. */
+const NARRATIVE = [
   {
-    id: 1,
-    start: 0,
-    end: 0.15,
-    text: 'دو هزار و پانصد سال پیش، در جنوب ایران، شهری بر ستون‌های سنگین برپا شد که شکوهش هنوز زنده است.',
+    from: 0,
+    to: 0.135,
+    text: 'دو هزار و پانصد سال پیش، در سرزمینی که امروز جنوب ایران است، شهری با شکوهِ حیرت‌انگیز برپا بود.',
   },
   {
-    id: 2,
-    start: 0.16,
-    end: 0.36,
-    text: 'این بنا، که به دست پادشاهان هخامنشی ساخته شد، پایتخت تشریفاتی بزرگ‌ترین امپراتوری زمان خود بود.',
+    from: 0.14,
+    to: 0.265,
+    text: 'این شهر به دست پادشاهان توانمند ساخته شد و پایتخت تشریفاتیِ شاهنشاهی هخامنشی، بزرگ‌ترین امپراتوری روزگار خود، بود.',
   },
   {
-    id: 3,
-    start: 0.38,
-    end: 0.58,
-    text: 'امروز، ما آن را تخت جمشید می‌شناسیم؛ و کانون نوین ادامه‌دهنده‌ی همان روایت است.',
+    from: 0.27,
+    to: 0.395,
+    text: 'امروز، ما آن را تخت جمشید می‌شناسیم.',
   },
 ];
 
-const PRESENTS_START = 0.6;
-const PRESENTS_END = 0.78;
-const LOGO_START = 0.8;
+const JOURNEY = [
+  { from: 0.685, to: 0.78, text: 'تخت جمشید را داریوش یکم در حدود ۵۱۸ پیش از میلاد بنیان گذاشت،' },
+  { from: 0.785, to: 0.875, text: 'و آن را به یادمانی از شکوه شاهنشاهی هخامنشی بدل کرد؛ زبان تصویری تازه‌ای که قدرت پادشاه را جاودانه می‌کرد.' },
+  { from: 0.88, to: 0.962, text: 'خود را جای یک فرستادهٔ آن روزگار بگذار؛ در راهِ رسیدن به پایتخت، برای ادای احترام به پادشاه…' },
+];
 
-function windowOpacity(progress, start, end, fade = 0.035) {
-  if (progress < start || progress > end) return 0;
-  const fadeIn = start <= 0 ? 1 : Math.min(1, (progress - start) / fade);
-  const fadeOut = end >= 1 ? 1 : Math.min(1, (end - progress) / fade);
+const PRESENTS = { from: 0.412, to: 0.505 };
+const TITLE = { from: 0.528, to: 0.665 };
+
+/* The document scrolls with `scroll-behavior: smooth`, which would turn the
+   hand-off to the site into an interrupted animation that keeps its offset. */
+function resetScroll() {
+  // assigning scrollTop is an instant scroll and ignores `scroll-behavior: smooth`
+  document.documentElement.scrollTop = 0;
+  document.body.scrollTop = 0;
+}
+
+function windowOpacity(progress, from, to, fade = 0.028) {
+  if (progress < from || progress > to) return 0;
+  const fadeIn = from <= 0 ? 1 : Math.min(1, (progress - from) / fade);
+  const fadeOut = to >= 1 ? 1 : Math.min(1, (to - progress) / fade);
   return Math.max(0, Math.min(fadeIn, fadeOut));
 }
 
-function NovinMark({ className = '' }) {
+function Mark({ className = '' }) {
   return (
     <svg viewBox="0 0 96 40" className={className} aria-hidden="true" fill="none">
       <circle cx="48" cy="20" r="5.2" stroke="currentColor" strokeWidth="1.2" />
@@ -56,269 +67,257 @@ function NovinMark({ className = '' }) {
   );
 }
 
-function LoaderRing({ progress, leaving }) {
-  const petals = 34;
-  return (
-    <div className={leaving ? 'intro-loader is-leaving' : 'intro-loader'} role="status" aria-live="polite">
-      <svg viewBox="0 0 120 120" className="size-36 sm:size-40">
-        {Array.from({ length: petals }).map((_, index) => {
-          const angle = (index / petals) * Math.PI * 2;
-          const active = index / petals <= progress / 100;
-          return (
-            <circle
-              key={index}
-              cx={60 + Math.cos(angle) * 37}
-              cy={60 + Math.sin(angle) * 37}
-              r={11.5}
-              fill="none"
-              stroke={active ? '#f6cea0' : 'rgba(197,180,153,0.3)'}
-              strokeWidth="1"
-            />
-          );
-        })}
-        <text
-          x="60"
-          y="65.5"
-          textAnchor="middle"
-          fill="#e6dcc5"
-          fontSize="14"
-          fontFamily="'Vazirmatn Variable', sans-serif"
-        >
-          {Math.round(progress)}
-        </text>
-      </svg>
-      <p className="mt-4 text-[13px] tracking-wide text-[#c5b499]">در حال آماده‌سازی صحنه…</p>
-    </div>
-  );
-}
-
-function StaticFallback({ onExit }) {
-  return (
-    <div className="intro-shell min-h-dvh">
-      <div className="sticky top-0 z-40 flex items-center justify-between border-b border-white/10 bg-[#252525]/90 px-5 py-3 backdrop-blur">
-        <span className="intro-brand">کانون نوین</span>
-        <button type="button" className="intro-skip" onClick={onExit}>
-          رفتن به خانه
-          <ArrowLeft className="size-3.5" aria-hidden="true" />
-        </button>
-      </div>
-      {SCREENS.map((screen, index) => (
-        <section key={screen.id} className="relative flex min-h-[72vh] items-center overflow-hidden border-b border-white/5">
-          <PersepolisScene className="absolute inset-0 size-full opacity-25" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#252525] via-[#252525]/80 to-[#252525]/45" />
-          <div className="container-page relative py-16 text-center">
-            <p className="intro-kicker">کانون نوین · تجربه سینمایی</p>
-            {index === 0 ? (
-              <h1 className="intro-line mx-auto mt-4">{screen.text}</h1>
-            ) : (
-              <h2 className="intro-line mx-auto mt-4">{screen.text}</h2>
-            )}
-            <WingedDivider className="mx-auto mt-8 h-5 w-56 text-[#79644b]" />
-          </div>
-        </section>
-      ))}
-      <section className="flex flex-col items-center gap-6 px-6 py-20 text-center">
-        <NovinMark className="h-9 w-24 text-[#f6cea0]" />
-        <p className="text-[15px] text-[#c5b499]">تقدیم می‌کند</p>
-        <h2 className="intro-title">کانون نوین</h2>
-        <p className="intro-subtitle">بازآفرینی فرهنگ</p>
-        <button type="button" className="intro-enter" onClick={onExit}>ورود</button>
-        <p className="text-[13px] text-[#c5b499]/80">
-          این نسخه‌ی ساده به‌دلیل تنظیم «کاهش حرکت» در سیستم شما یا پشتیبانی‌نشدن گرافیک سه‌بعدی نمایش داده می‌شود.
-        </p>
-      </section>
-    </div>
-  );
-}
-
 export default function Intro() {
   const navigate = useNavigate();
   const reducedMotion = useReducedMotion();
   const trackRef = useRef(null);
-  const rafRef = useRef(0);
+  const audioRef = useRef(null);
+  const clickRef = useRef(null);
+  const leftRef = useRef(false);
   const [progress, setProgress] = useState(0);
-  const [ready, setReady] = useState(false);
   const [failed, setFailed] = useState(false);
-  const [loaderProgress, setLoaderProgress] = useState(0);
-  const [loaderGone, setLoaderGone] = useState(false);
-
-  const exit = () => navigate('/');
+  const [sound, setSound] = useState(false);
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    if (reducedMotion) return undefined;
     window.scrollTo(0, 0);
+    let frame = 0;
     const measure = () => {
+      frame = 0;
       const track = trackRef.current;
       if (!track) return;
       const scrollable = track.offsetHeight - window.innerHeight;
       const top = track.getBoundingClientRect().top;
-      const value = scrollable > 0 ? Math.min(1, Math.max(0, -top / scrollable)) : 0;
-      cancelAnimationFrame(rafRef.current);
-      rafRef.current = requestAnimationFrame(() => setProgress(value));
+      setProgress(scrollable > 0 ? Math.min(1, Math.max(0, -top / scrollable)) : 0);
+    };
+    const onScroll = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(measure);
     };
     measure();
-    window.addEventListener('scroll', measure, { passive: true });
-    window.addEventListener('resize', measure);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
     return () => {
-      window.removeEventListener('scroll', measure);
-      window.removeEventListener('resize', measure);
-      cancelAnimationFrame(rafRef.current);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      cancelAnimationFrame(frame);
     };
-  }, [reducedMotion]);
+  }, []);
+
+  // leaving the opening must not leave the site scrolled down
+  useEffect(() => () => {
+    resetScroll();
+    requestAnimationFrame(resetScroll);
+  }, []);
 
   useEffect(() => {
-    if (reducedMotion || loaderGone) return undefined;
-    const timer = window.setInterval(() => {
-      setLoaderProgress((current) => {
-        if (current >= 100) return current;
-        if (ready) return Math.min(100, current + 7);
-        return Math.min(92, current + 2);
-      });
-    }, 40);
-    return () => window.clearInterval(timer);
-  }, [ready, reducedMotion, loaderGone]);
+    const audio = new Audio('/intro/ambient.ogg');
+    audio.loop = true;
+    audio.volume = 0.45;
+    audio.preload = 'auto';
+    audioRef.current = audio;
+    return () => {
+      audio.pause();
+      audio.src = '';
+    };
+  }, []);
 
+  // Never hold the opening behind its loader if the artwork cannot start.
   useEffect(() => {
-    if (!ready || loaderGone || reducedMotion) return undefined;
-    const timer = window.setTimeout(() => setLoaderGone(true), 420);
+    if (ready) return undefined;
+    const timer = window.setTimeout(() => setReady(true), 3200);
     return () => window.clearTimeout(timer);
-  }, [ready, loaderGone, reducedMotion]);
+  }, [ready]);
 
-  // Never leave the opening behind a loader if the scene cannot start.
+  /* Hand-off to the site: the opening is 820vh tall, so the browser would
+     otherwise restore its offset on the next route. Reset first, then leave. */
+  const leaveTo = (replace) => {
+    if (leftRef.current) return;
+    leftRef.current = true;
+    resetScroll();
+    window.setTimeout(() => {
+      navigate('/', { replace });
+      resetScroll();
+      requestAnimationFrame(resetScroll);
+    }, 80);
+  };
+
   useEffect(() => {
-    if (reducedMotion || ready) return undefined;
-    const timer = window.setTimeout(() => setLoaderGone(true), 9000);
-    return () => window.clearTimeout(timer);
-  }, [ready, reducedMotion]);
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  }, []);
 
   useEffect(() => {
-    const onKey = (event) => { if (event.key === 'Escape') navigate('/'); };
-    document.addEventListener('keydown', onKey);
-    return () => document.removeEventListener('keydown', onKey);
-  }, [navigate]);
+    if (progress < 0.985) return;
+    leaveTo(true);
+  }, [progress]);
 
-  const indicatorOpacity = progress < 0.02 ? 1 - progress / 0.02 : 0;
-  const logoOpacity = windowOpacity(progress, LOGO_START, 1, 0.04);
+  const toggleSound = () => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    if (sound) {
+      audio.pause();
+      setSound(false);
+      return;
+    }
+    audio.play().then(() => setSound(true)).catch(() => setSound(false));
+  };
+
+  const scrollToProgress = (value) => {
+    const track = trackRef.current;
+    if (!track) return;
+    const scrollable = track.offsetHeight - window.innerHeight;
+    window.scrollTo({ top: track.offsetTop + scrollable * value, behavior: 'smooth' });
+  };
+
+  const enterJourney = () => {
+    const audio = clickRef.current;
+    if (audio) {
+      audio.currentTime = 0;
+      audio.play().catch(() => {});
+    }
+    scrollToProgress(0.7);
+  };
+
+  const leave = () => leaveTo(false);
 
   return (
     <>
       <Seo
         title="کانون نوین · تجربه سینمایی"
-        description="یک تجربه‌ی روایی و سه‌بعدی از میراث فرهنگی تا امکان‌های آینده؛ کانون نوین."
+        description="یک تجربه‌ی روایی از تخت جمشید تا کانون نوین؛ از دل تاریخ، به سوی آینده."
         noIndex
       />
+      <audio ref={clickRef} src="/intro/click.ogg" preload="auto" />
 
-      {reducedMotion || failed ? (
-        <StaticFallback onExit={exit} />
-      ) : (
-        <div className="intro-shell relative min-h-dvh">
-          <div className="pointer-events-none fixed inset-0 z-0">
-            <GateCanvas
+      <div className="intro-shell relative min-h-dvh">
+        <div className="intro-backdrop">
+          {reducedMotion || failed ? (
+            <img src="/intro/gate-dusk.webp" alt="" />
+          ) : (
+            <GateBackdrop
               className="size-full"
-              mode="intro"
-              progress={progress}
+              progress={Math.min(1, 0.5 + (progress / 0.55) * 0.5)}
+              push={Math.min(1, Math.max(0, (progress - 0.665) / 0.3))}
               onReady={() => setReady(true)}
               onFail={() => setFailed(true)}
             />
-          </div>
+          )}
+          <div className="intro-scrim" aria-hidden="true" />
+          <div
+            className="intro-veil"
+            style={{ opacity: Math.min(1, Math.max(0, (progress - 0.955) / 0.045)) }}
+            aria-hidden="true"
+          />
+        </div>
 
-          {/* Brand, as the reference keeps its mark in the top corner. */}
-          <div className="pointer-events-none fixed inset-x-0 top-0 z-30 flex items-start justify-between px-5 py-4 sm:px-8 sm:py-5">
-            <span className="intro-brand">کانون نوین</span>
-            <button type="button" className="intro-skip pointer-events-auto" onClick={exit}>
-              <X className="size-3.5" aria-hidden="true" />
-              رد کردن
+        <div className="intro-topbar">
+          <div className="intro-topbar-actions">
+            <button
+              type="button"
+              className="intro-icon-button"
+              onClick={toggleSound}
+              aria-pressed={sound}
+              aria-label={sound ? 'بی‌صدا کردن' : 'روشن کردن صدا'}
+            >
+              {sound ? <Volume2 className="size-4" aria-hidden="true" /> : <VolumeX className="size-4" aria-hidden="true" />}
+            </button>
+            <button type="button" className="intro-icon-button" onClick={leave} aria-label="رد کردن تجربه سینمایی">
+              <X className="size-4" aria-hidden="true" />
             </button>
           </div>
-
-          {/* Vertical progress rail on the right edge. */}
-          <div className="intro-rail" aria-hidden="true">
-            <span style={{ transform: `scaleY(${progress})` }} />
-          </div>
-
-          <div ref={trackRef} className="relative z-10" style={{ height: '500vh' }}>
-            <div className="sticky top-0 h-dvh overflow-hidden">
-              {SCREENS.map((screen) => {
-                const opacity = windowOpacity(progress, screen.start, screen.end);
-                return (
-                  <div
-                    key={screen.id}
-                    className="intro-screen"
-                    style={{ opacity, visibility: opacity > 0.01 ? 'visible' : 'hidden' }}
-                    aria-hidden={opacity < 0.1}
-                  >
-                    <p
-                      className="intro-line"
-                      style={{ transform: `translateY(${(1 - opacity) * 14}px)` }}
-                    >
-                      {screen.text}
-                    </p>
-                  </div>
-                );
-              })}
-
-              {/* «تقدیم می‌کند» — the presenting mark. */}
-              <div
-                className="intro-screen"
-                style={{
-                  opacity: windowOpacity(progress, PRESENTS_START, PRESENTS_END),
-                  visibility: progress >= PRESENTS_START && progress <= PRESENTS_END ? 'visible' : 'hidden',
-                }}
-              >
-                <div className="flex flex-col items-center">
-                  <NovinMark className="h-8 w-24 text-[#f6cea0] sm:h-10 sm:w-28" />
-                  <p className="mt-4 text-[15px] text-[#e6dcc5]">تقدیم می‌کند</p>
-                </div>
-              </div>
-
-              {/* Wordmark and enter control. */}
-              <div
-                className="intro-screen"
-                style={{
-                  opacity: logoOpacity,
-                  visibility: logoOpacity > 0.01 ? 'visible' : 'hidden',
-                }}
-              >
-                <div
-                  className="flex flex-col items-center"
-                  style={{ transform: `scale(${0.96 + 0.04 * logoOpacity})` }}
-                >
-                  <h1 className="intro-title">کانون نوین</h1>
-                  <p className="intro-subtitle">بازآفرینی فرهنگ</p>
-                  <button
-                    type="button"
-                    className="intro-enter mt-10"
-                    onClick={exit}
-                    style={{ pointerEvents: logoOpacity > 0.6 ? 'auto' : 'none' }}
-                  >
-                    ورود
-                  </button>
-                </div>
-              </div>
-
-              {/* Scroll invitation, fading out once the journey starts. */}
-              <div className="intro-indicator" style={{ opacity: indicatorOpacity }} aria-hidden="true">
-                <span className="intro-indicator-ring">
-                  <ArrowDown className="intro-indicator-arrow size-4" aria-hidden="true" />
-                </span>
-                <span className="intro-indicator-label">برای ادامه، پیمایش کنید</span>
-              </div>
-
-              <p
-                className="intro-enter-hint"
-                style={{ opacity: logoOpacity > 0.6 ? 1 : 0 }}
-                aria-hidden="true"
-              >
-                جهت ادامه روی «ورود» کلیک کنید
-              </p>
-            </div>
-          </div>
-
-          {!loaderGone && (
-            <LoaderRing progress={loaderProgress} leaving={ready && loaderProgress >= 100} />
-          )}
+          <span className="intro-brand">کانون نوین</span>
+          <span className="intro-topbar-spacer" aria-hidden="true" />
         </div>
-      )}
+
+        <div ref={trackRef} className="relative z-10" style={{ height: '820vh' }}>
+          <div className="sticky top-0 h-dvh overflow-hidden">
+            {NARRATIVE.map((stage) => {
+              const opacity = windowOpacity(progress, stage.from, stage.to);
+              return (
+                <div
+                  key={stage.text}
+                  className="intro-stage"
+                  style={{ opacity, visibility: opacity > 0.01 ? 'visible' : 'hidden' }}
+                >
+                  <p className="intro-line" style={{ transform: `translateY(${(1 - opacity) * 10}px)` }}>
+                    {stage.text}
+                  </p>
+                </div>
+              );
+            })}
+
+            <div
+              className="intro-stage"
+              style={{
+                opacity: windowOpacity(progress, PRESENTS.from, PRESENTS.to),
+                visibility: progress >= PRESENTS.from && progress <= PRESENTS.to ? 'visible' : 'hidden',
+              }}
+            >
+              <div className="intro-presents">
+                <Mark className="h-9 w-24 text-[#f6cea0]" />
+                <p className="intro-presents-label">کانون نوین تقدیم می‌کند</p>
+              </div>
+            </div>
+
+            <div
+              className="intro-stage"
+              style={{
+                opacity: windowOpacity(progress, TITLE.from, TITLE.to),
+                visibility: progress >= TITLE.from && progress <= TITLE.to ? 'visible' : 'hidden',
+              }}
+            >
+              <div className="intro-lockup">
+                <h1 className="intro-wordmark">کانون نوین</h1>
+                <p className="intro-wordmark-suffix">بازآفرینی فرهنگ</p>
+                <button type="button" className="intro-enter" onClick={enterJourney}>
+                  ورود
+                </button>
+              </div>
+            </div>
+
+            {JOURNEY.map((stage) => {
+              const opacity = windowOpacity(progress, stage.from, stage.to);
+              return (
+                <div
+                  key={stage.text}
+                  className="intro-stage"
+                  style={{ opacity, visibility: opacity > 0.01 ? 'visible' : 'hidden' }}
+                >
+                  <p className="intro-line" style={{ transform: `translateY(${(1 - opacity) * 10}px)` }}>
+                    {stage.text}
+                  </p>
+                </div>
+              );
+            })}
+
+            <ScrollRing
+              label="برای ادامه اسکرول کنید"
+              onClick={() => scrollToProgress(Math.min(1, (Math.floor(progress / 0.13) + 1) * 0.13))}
+              style={{
+                opacity: progress > TITLE.from && progress < TITLE.to
+                  ? 0
+                  : 1 - Math.min(1, progress / 0.06),
+              }}
+            />
+
+            <p
+              className="intro-enter-hint"
+              style={{ opacity: windowOpacity(progress, TITLE.from + 0.012, TITLE.to) }}
+            >
+              برای ادامه روی «ورود» کلیک کنید
+            </p>
+          </div>
+        </div>
+
+        <div
+          className="intro-loader"
+          style={{ opacity: ready ? 0 : 1, pointerEvents: ready ? 'none' : 'auto' }}
+          aria-hidden={ready}
+        >
+          <p className="intro-loader-mark">کانون نوین</p>
+          <p className="intro-loader-note">بهترین تجربه با صدا</p>
+        </div>
+      </div>
     </>
   );
 }
