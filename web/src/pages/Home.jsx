@@ -7,6 +7,7 @@ import { useFetch } from '../lib/hooks';
 import { useSite } from '../lib/site';
 import { Seo } from '../components/Seo';
 import { PersepolisScene, WingedDivider } from '../components/art/Art';
+import { GateCanvas } from '../components/art/GateCanvas';
 import { Button, Alert, Spinner } from '../components/ui';
 import { SectionHeading } from '../components/PageHero';
 import {
@@ -40,7 +41,7 @@ export default function Home() {
 
       {/* ------------------------------------------------------------- Hero */}
       <section className="relative overflow-hidden bg-navy-950 text-sand-100">
-        <PersepolisScene className="absolute inset-0 size-full" />
+        <GateCanvas className="absolute inset-0 size-full" mode="hero" />
         <div className="absolute inset-0 bg-gradient-to-l from-navy-950 via-navy-950/85 to-navy-950/35" />
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-navy-950 to-transparent" />
         <div className="container-page relative py-16 sm:py-24 lg:py-28">

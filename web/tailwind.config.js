@@ -28,6 +28,7 @@ export default {
       },
       fontFamily: {
         sans: ['"Vazirmatn Variable"', 'Vazirmatn', 'system-ui', 'sans-serif'],
+        naskh: ['"Noto Naskh Arabic Variable"', '"Vazirmatn Variable"', 'serif'],
       },
       fontSize: {
         'display-lg': ['clamp(2.6rem, 6vw, 4.6rem)', { lineHeight: '1.15', letterSpacing: '-0.01em' }],
