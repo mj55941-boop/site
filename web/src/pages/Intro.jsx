@@ -4,6 +4,7 @@ import { Volume2, VolumeX, X } from 'lucide-react';
 import { DepthBackdrop } from '../components/intro/DepthBackdrop';
 import { ChromaEmblem } from '../components/intro/ChromaEmblem';
 import { ScrollRing } from '../components/intro/ScrollRing';
+import { ScaleEmblem } from '../components/intro/ScaleEmblem';
 import { useReducedMotion } from '../lib/hooks';
 import { Seo } from '../components/Seo';
 import {
@@ -71,6 +72,7 @@ export default function Intro() {
   const [failed, setFailed] = useState(false);
   const [sound, setSound] = useState(false);
   const [ready, setReady] = useState(false);
+  const [loadPct, setLoadPct] = useState(0);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -120,6 +122,24 @@ export default function Intro() {
     if (ready) return undefined;
     const timer = window.setTimeout(() => setReady(true), 4200);
     return () => window.clearTimeout(timer);
+  }, [ready]);
+
+  // The emblem ring doubles as the loading indicator: it fills while the
+  // artwork is prepared and completes on its own if nothing is pending.
+  useEffect(() => {
+    if (ready) {
+      setLoadPct(1);
+      return undefined;
+    }
+    let frame = 0;
+    const start = performance.now();
+    const tick = (now) => {
+      const value = Math.min(0.92, (now - start) / 1700);
+      setLoadPct(value);
+      if (value < 0.92) frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
   }, [ready]);
 
   /* Hand-off to the site: the opening is a long scroll track, so the browser
@@ -333,7 +353,12 @@ export default function Intro() {
           style={{ opacity: ready ? 0 : 1, pointerEvents: ready ? 'none' : 'auto' }}
           aria-hidden={ready}
         >
-          <p className="intro-loader-mark">کانون نوین</p>
+          <span className="intro-loader-brand">کانون نوین</span>
+          <ScaleEmblem progress={loadPct} className="intro-loader-emblem">
+            <span className="intro-loader-num">
+              {Math.round(loadPct * 100).toLocaleString('fa-IR')}
+            </span>
+          </ScaleEmblem>
           <p className="intro-loader-note">بهترین تجربه با صدا</p>
         </div>
       </div>
