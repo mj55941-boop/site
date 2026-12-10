@@ -1,47 +1,40 @@
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Volume2, VolumeX, X } from 'lucide-react';
-import { GateBackdrop } from '../components/intro/GateBackdrop';
+import { DepthBackdrop } from '../components/intro/DepthBackdrop';
+import { ChromaEmblem } from '../components/intro/ChromaEmblem';
 import { ScrollRing } from '../components/intro/ScrollRing';
 import { useReducedMotion } from '../lib/hooks';
 import { Seo } from '../components/Seo';
+import {
+  INTRO_SCENES,
+  NARRATIVE,
+  PALACE,
+  PRESENTS,
+  TITLE,
+  FINAL,
+  FINAL_LINE,
+  sceneJourney,
+  scenePush,
+} from '../lib/introTimeline';
 
 /* The opening follows the reference sequence: three narrative lines over the
    gate, the presenting mark, the wordmark with its enter control, then a
-   scroll-driven approach to the gate that hands over to the site. */
-const NARRATIVE = [
-  {
-    from: 0,
-    to: 0.135,
-    text: 'دو هزار و پانصد سال پیش، در سرزمینی که امروز جنوب ایران است، شهری با شکوهِ حیرت‌انگیز برپا بود.',
-  },
-  {
-    from: 0.14,
-    to: 0.265,
-    text: 'این شهر به دست پادشاهان توانمند ساخته شد و پایتخت تشریفاتیِ شاهنشاهی هخامنشی، بزرگ‌ترین امپراتوری روزگار خود، بود.',
-  },
-  {
-    from: 0.27,
-    to: 0.395,
-    text: 'امروز، ما آن را تخت جمشید می‌شناسیم.',
-  },
-];
-
-const JOURNEY = [
-  { from: 0.685, to: 0.78, text: 'تخت جمشید را داریوش یکم در حدود ۵۱۸ پیش از میلاد بنیان گذاشت،' },
-  { from: 0.785, to: 0.875, text: 'و آن را به یادمانی از شکوه شاهنشاهی هخامنشی بدل کرد؛ زبان تصویری تازه‌ای که قدرت پادشاه را جاودانه می‌کرد.' },
-  { from: 0.88, to: 0.962, text: 'خود را جای یک فرستادهٔ آن روزگار بگذار؛ در راهِ رسیدن به پایتخت، برای ادای احترام به پادشاه…' },
-];
-
-const PRESENTS = { from: 0.412, to: 0.505 };
-const TITLE = { from: 0.528, to: 0.665 };
+   scroll-driven journey — through the gate, into the Apadana hall and up to the
+   throne — that ends on the chroma-keyed emblem and hands over to the site. */
 
 /* The document scrolls with `scroll-behavior: smooth`, which would turn the
    hand-off to the site into an interrupted animation that keeps its offset. */
 function resetScroll() {
-  // assigning scrollTop is an instant scroll and ignores `scroll-behavior: smooth`
-  document.documentElement.scrollTop = 0;
+  // `scroll-behavior: smooth` on the document would animate this reset and leave
+  // the site part-way down, so force an instant jump for the hand-off.
+  const root = document.documentElement;
+  const previous = root.style.scrollBehavior;
+  root.style.scrollBehavior = 'auto';
+  window.scrollTo(0, 0);
+  root.scrollTop = 0;
   document.body.scrollTop = 0;
+  root.style.scrollBehavior = previous;
 }
 
 function windowOpacity(progress, from, to, fade = 0.028) {
@@ -125,12 +118,12 @@ export default function Intro() {
   // Never hold the opening behind its loader if the artwork cannot start.
   useEffect(() => {
     if (ready) return undefined;
-    const timer = window.setTimeout(() => setReady(true), 3200);
+    const timer = window.setTimeout(() => setReady(true), 4200);
     return () => window.clearTimeout(timer);
   }, [ready]);
 
-  /* Hand-off to the site: the opening is 820vh tall, so the browser would
-     otherwise restore its offset on the next route. Reset first, then leave. */
+  /* Hand-off to the site: the opening is a long scroll track, so the browser
+     would otherwise restore its offset on the next route. Reset first, then leave. */
   const leaveTo = (replace) => {
     if (leftRef.current) return;
     leftRef.current = true;
@@ -147,7 +140,7 @@ export default function Intro() {
   }, []);
 
   useEffect(() => {
-    if (progress < 0.985) return;
+    if (progress < FINAL.to) return;
     leaveTo(true);
   }, [progress]);
 
@@ -175,10 +168,13 @@ export default function Intro() {
       audio.currentTime = 0;
       audio.play().catch(() => {});
     }
-    scrollToProgress(0.7);
+    scrollToProgress(0.505);
   };
 
   const leave = () => leaveTo(false);
+
+  const finalOpacity = windowOpacity(progress, FINAL.from, FINAL.to);
+  const emblemOpacity = Math.min(1, Math.max(0, (progress - FINAL.from - 0.012) / 0.06));
 
   return (
     <>
@@ -194,10 +190,11 @@ export default function Intro() {
           {reducedMotion || failed ? (
             <img src="/intro/gate-dusk.webp" alt="" />
           ) : (
-            <GateBackdrop
+            <DepthBackdrop
               className="size-full"
-              progress={Math.min(1, 0.5 + (progress / 0.55) * 0.5)}
-              push={Math.min(1, Math.max(0, (progress - 0.665) / 0.3))}
+              scenes={INTRO_SCENES}
+              journey={sceneJourney(progress)}
+              push={scenePush(progress)}
               onReady={() => setReady(true)}
               onFail={() => setFailed(true)}
             />
@@ -229,7 +226,7 @@ export default function Intro() {
           <span className="intro-topbar-spacer" aria-hidden="true" />
         </div>
 
-        <div ref={trackRef} className="relative z-10" style={{ height: '820vh' }}>
+        <div ref={trackRef} className="relative z-10" style={{ height: '1200vh' }}>
           <div className="sticky top-0 h-dvh overflow-hidden">
             {NARRATIVE.map((stage) => {
               const opacity = windowOpacity(progress, stage.from, stage.to);
@@ -275,7 +272,7 @@ export default function Intro() {
               </div>
             </div>
 
-            {JOURNEY.map((stage) => {
+            {PALACE.map((stage) => {
               const opacity = windowOpacity(progress, stage.from, stage.to);
               return (
                 <div
@@ -289,6 +286,28 @@ export default function Intro() {
                 </div>
               );
             })}
+
+            <div
+              className="intro-stage"
+              style={{
+                opacity: finalOpacity,
+                visibility: finalOpacity > 0.01 ? 'visible' : 'hidden',
+              }}
+            >
+              <div className="intro-final">
+                <div className="intro-emblem-wrap">
+                  <span className="intro-emblem-glow" aria-hidden="true" />
+                  {reducedMotion || failed ? null : (
+                    <ChromaEmblem className="intro-emblem" opacity={emblemOpacity} />
+                  )}
+                </div>
+                <p className="intro-final-line">{FINAL_LINE}</p>
+                <h2 className="intro-wordmark intro-final-mark">کانون نوین</h2>
+                <button type="button" className="intro-enter intro-enter-wide" onClick={leave}>
+                  ورود به سایت
+                </button>
+              </div>
+            </div>
 
             <ScrollRing
               label="برای ادامه اسکرول کنید"

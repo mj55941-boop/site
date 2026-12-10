@@ -36,6 +36,7 @@ uniform sampler2D _End;
 uniform highp sampler2D _Depth;
 
 uniform highp float _Progress;
+uniform highp float _Global;
 uniform highp float _Push;
 uniform highp float _Time;
 uniform float _Frame;
@@ -102,22 +103,25 @@ void main(void) {
   vec3 start = sqr(texture2D(_Start, pushed).rgb);
   vec3 end = sqr(texture2D(_End, pushed).rgb);
 
-  float colorprogress = smoothstep(.65, 1., _Progress);
-  float fadeprogress = smoothstep(0., .1, _Progress);
-  float blackprogress = .5 + .5 * smoothstep(0., .5, _Progress);
-  float darkprogress = .25 + .75 * smoothstep(0.45, 0.65, _Progress);
-  float fogprogress = smoothstep(1., .9, _Progress);
+  // _Global runs across the whole opening (light rises, fog clears), _Progress
+  // across the current pair of stills, so every scene change cross-dissolves
+  // without dragging the whole image back down to black.
+  float colorprogress = smoothstep(.45, 1., _Global);
+  float fadeprogress = smoothstep(0., .08, _Progress);
+  float blackprogress = .55 + .45 * smoothstep(0., .12, _Global);
+  float darkprogress = .35 + .65 * smoothstep(0., .16, _Global);
+  float fogprogress = smoothstep(.34, .08, _Global);
 
-  vec3 col = mix(start, end, colorprogress) * darkprogress;
+  vec3 col = mix(start, end, smoothstep(.12, .88, _Progress)) * darkprogress * blackprogress;
 
   float rdy = (vUV.y - .4) * .4;
   if (abs(rdy) < 0.00001) rdy = 0.00001;
 
   float dist = 100. * depth + 2.5;
-  float fog = fogNoise(vUV + vec2(-.1 * _Progress, 0.)) * 0.1 * smoothstep(.9, .5, _Progress);
+  float fog = fogNoise(vUV + vec2(-.1 * _Progress, 0.)) * 0.1 * fogprogress;
 
-  float a = mix(1. + fog, fog, smoothstep(0.3, 1., _Progress));
-  float b = mix(.15 - fog, 1. - fog, smoothstep(.0, .5, _Progress));
+  float a = mix(1. + fog, fog, fogprogress);
+  float b = mix(.15 - fog, 1. - fog, 1. - fogprogress);
   float fogAmount = clamp((a / b) * exp(-2.5 * b) * (1.0 - exp(-dist * rdy * b)) / rdy, 0., .99) * fogprogress;
 
   vec3 fogColor = (.1 + (1. + fog) * mix(sqr(vec3(40. / 255., 60. / 255., 80. / 255.)), sqr(vec3(120. / 255., 140. / 255., 170. / 255.)), colorprogress)) * blackprogress;
