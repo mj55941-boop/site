@@ -52,6 +52,35 @@ function sceneJourney(progress) {
 const scenePush = (progress) => 0.55 * (sceneJourney(progress) / (SCENES.length - 1));
 
 /* -------------------------------------------------------------------- dom */
+/* The emblem ring that fills while the artwork is prepared. */
+const SCALLOPS = 36;
+const LOADER_ARC = 2 * Math.PI * 50;
+
+function scallopPath(radius, bulge) {
+  const points = [];
+  for (let i = 0; i < SCALLOPS; i += 1) {
+    const angle = (i / SCALLOPS) * Math.PI * 2 - Math.PI / 2;
+    points.push([100 + Math.cos(angle) * radius, 100 + Math.sin(angle) * radius]);
+  }
+  const chord = Math.hypot(points[1][0] - points[0][0], points[1][1] - points[0][1]);
+  const r = (chord / 2) * bulge;
+  let d = `M${points[0][0].toFixed(2)} ${points[0][1].toFixed(2)}`;
+  for (let i = 1; i <= SCALLOPS; i += 1) {
+    const p = points[i % SCALLOPS];
+    d += ` A${r.toFixed(2)} ${r.toFixed(2)} 0 0 1 ${p[0].toFixed(2)} ${p[1].toFixed(2)}`;
+  }
+  return `${d} Z`;
+}
+
+function loaderEmblemSvg() {
+  return `<svg viewBox="0 0 200 200" fill="none" aria-hidden="true">
+    <path d="${scallopPath(86, 1.12)}" stroke="currentColor" stroke-width="0.9" opacity="0.8"/>
+    <path d="${scallopPath(66, 1.1)}" stroke="currentColor" stroke-width="0.6" opacity="0.4"/>
+    <circle cx="100" cy="100" r="50" stroke="currentColor" stroke-width="0.6" opacity="0.16"/>
+    <circle class="intro-loader-arc" cx="100" cy="100" r="50" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="${LOADER_ARC}" stroke-dashoffset="${LOADER_ARC}" transform="rotate(-90 100 100)"/>
+  </svg>`;
+}
+
 const root = document.getElementById('novin-intro');
 root.innerHTML = `
   <div class="intro-shell">
@@ -69,7 +98,7 @@ root.innerHTML = `
       <span class="intro-topbar-spacer"></span>
     </div>
     <div class="intro-track"><div class="intro-sticky"></div></div>
-    <div class="intro-loader"><p class="intro-loader-mark">کانون نوین</p><p class="intro-loader-note">بهترین تجربه با صدا</p></div>
+    <div class="intro-loader"><span class="intro-loader-brand">کانون نوین</span><div class="intro-loader-emblem">${loaderEmblemSvg()}<span class="intro-loader-num">۰</span></div><p class="intro-loader-note">بهترین تجربه با صدا</p></div>
   </div>`;
 
 const shell = root.querySelector('.intro-shell');
@@ -77,6 +106,32 @@ const sticky = root.querySelector('.intro-sticky');
 const canvas = root.querySelector('.intro-canvas');
 const veil = root.querySelector('.intro-veil');
 const loader = root.querySelector('.intro-loader');
+const loaderNum = root.querySelector('.intro-loader-num');
+const loaderArc = root.querySelector('.intro-loader-arc');
+const loadStart = performance.now();
+let loadPct = 0;
+let loadDone = false;
+
+function paintLoader() {
+  if (loaderNum) loaderNum.textContent = Math.round(loadPct * 100).toLocaleString('fa-IR');
+  if (loaderArc) loaderArc.style.strokeDashoffset = String(LOADER_ARC * (1 - loadPct));
+}
+
+function finishLoader() {
+  loadDone = true;
+  loadPct = 1;
+  paintLoader();
+  loader.style.opacity = '0';
+}
+
+function tickLoader(now) {
+  if (loadDone) return;
+  loadPct = Math.min(0.92, (now - loadStart) / 1700);
+  paintLoader();
+  requestAnimationFrame(tickLoader);
+}
+requestAnimationFrame(tickLoader);
+window.setTimeout(finishLoader, 4200);
 
 const nodes = STAGES.map((stage) => {
   const element = document.createElement('div');
@@ -197,7 +252,7 @@ function createBackdrop(target) {
       } else {
         upload(depthTextures[index], depthCanvasFrom(image));
       }
-      if (index === 0) loader.style.opacity = '0';
+      if (index === 0) finishLoader();
     };
     image.src = scene.src;
   });
@@ -421,7 +476,7 @@ if (reduced) {
   shell.style.backgroundSize = 'cover';
   shell.style.backgroundPosition = 'center';
   canvas.style.display = 'none';
-  loader.style.opacity = '0';
+  finishLoader();
 }
 
 let ticking = false;
