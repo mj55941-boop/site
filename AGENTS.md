@@ -38,6 +38,19 @@ curl -s localhost:3000/api/health
 - No external service is required to boot. `JWT_SECRET` falls back to a local development
   value in compose; set a real one before deploying.
 
+## WordPress handover (`wordpress/`)
+
+- `wordpress/novin-theme/novin` — قالب وردپرس؛ `wordpress/novin-members` — افزونهٔ حساب اعضا و
+  ثبت‌نام دوره؛ `wordpress/novin-intro` — افزونهٔ اختیاری شورت‌کد `[novin_intro]`.
+- بسته‌های قابل نصب در `web/public/downloads/` هستند و با «صفحهٔ `/wordpress`» به کاربر داده
+  می‌شوند. پس از هر تغییر در `wordpress/` آن‌ها را دوباره بسازید؛ ریشهٔ پوشه در zip مهم است
+  (`novin/`، `novin-members/`، `novin-intro/`) وگرنه وردپرس بسته را نمی‌شناسد.
+- `novin-demo-content.xml` یک خروجی WXR 1.2 از دادهٔ همین دموست. تاریخ انتشار آیتم‌ها به «اکنون»
+  محدود شده، چون وردپرس نوشتهٔ دارای تاریخ آینده را «زمان‌بندی‌شده» می‌کند و در سایت نشان
+  نمی‌دهد؛ تاریخ واقعی هر دوره/رویداد در فیلدهای `novin_*` می‌ماند.
+- صفحه‌های `/contact/`، `/participation/`، `/submit-idea/` و `/submit-work/` در همان فایل
+  ساخته می‌شوند تا پیوندهای منو و صفحهٔ نخست قالب به ۴۰۴ نخورند.
+
 ## Sandbox preview overrides
 
 - `BASE44_PREVIEW_MODE=1` makes `web/vite.config.js` add the sandbox host wildcard to

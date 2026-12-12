@@ -22,6 +22,7 @@ import SubmitWork from './pages/SubmitWork';
 import Participation from './pages/Participation';
 import Contact from './pages/Contact';
 import Faq from './pages/Faq';
+import WordPress from './pages/WordPress';
 import StaticPage from './pages/StaticPage';
 import Login from './pages/Login';
 import Register from './pages/Register';
@@ -102,6 +103,7 @@ export default function App() {
           <Route path="participation" element={<Participation />} />
           <Route path="contact" element={<Contact />} />
           <Route path="faq" element={<Faq />} />
+          <Route path="wordpress" element={<WordPress />} />
           <Route path="terms" element={<StaticPage slug="terms" fallbackTitle="شرایط و قواعد استفاده" />} />
           <Route path="privacy" element={<StaticPage slug="privacy" fallbackTitle="سیاست حفظ حریم خصوصی" />} />
           <Route path="login" element={<Login />} />

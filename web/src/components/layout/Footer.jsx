@@ -173,6 +173,7 @@ export function Footer() {
             <li><Link to="/terms" className="hover:text-gold-300">قوانین و مقررات</Link></li>
             <li><Link to="/privacy" className="hover:text-gold-300">حریم خصوصی</Link></li>
             <li><Link to="/contact" className="hover:text-gold-300">تماس با ما</Link></li>
+            <li><Link to="/wordpress" className="hover:text-gold-300">نسخهٔ وردپرس</Link></li>
           </ul>
         </div>
         {settings?.demo_notice && (

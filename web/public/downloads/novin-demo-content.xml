@@ -1,0 +1,1160 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- محتوای نمونهٔ کانون نوین — برای درون‌ریزی در وردپرس (ابزارها ← درون‌ریزی) -->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+	<title>کانون نوین — محتوای نمونه</title>
+	<link>http://localhost</link>
+	<description>محتوای نمونهٔ دوره‌ها، رویدادها، فرصت‌ها و مقاله‌های کانون نوین</description>
+	<pubDate>Sat, 12 Dec 2026 16:02:16 GMT</pubDate>
+	<language>fa-IR</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>http://localhost</wp:base_site_url>
+	<wp:base_blog_url>http://localhost</wp:base_blog_url>
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[novin-admin]]></wp:author_login>
+		<wp:author_email><![CDATA[admin@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[کانون نوین]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[]]></wp:author_last_name>
+	</wp:author>
+	<wp:category>
+		<wp:term_id>1</wp:term_id>
+		<wp:category_nicename><![CDATA[arts]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[هنر و ادبیات]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>2</wp:term_id>
+		<wp:category_nicename><![CDATA[media-literacy]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[سواد رسانه‌ای]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>3</wp:term_id>
+		<wp:category_nicename><![CDATA[courses]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[دوره‌ها و کارگاه‌های آموزشی]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>4</wp:term_id>
+		<wp:category_nicename><![CDATA[opportunities]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[فرصت‌های شغلی و مهارت‌آموزی]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>5</wp:term_id>
+		<wp:category_nicename><![CDATA[events]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[اردوها و رویدادها]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>6</wp:term_id>
+		<wp:category_nicename><![CDATA[participation]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[مشارکت و فعالیت‌های اعضا]]></wp:cat_name>
+	</wp:category>
+	<item>
+		<title><![CDATA[روایت‌شناسی در ادبیات معاصر]]></title>
+		<link>http://localhost/course/revayat-shenasi-adabiat</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=100</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>در این دوره ساختار روایت، زاویه دید و ریتم را در نمونه‌های ادبیات معاصر فارسی بررسی می‌کنیم و هر جلسه یک تمرین نوشتن انجام می‌شود. جلسات پایانی به خوانش جمعی و بازخورد گروهی اختصاص دارد.</p>
+<p>پیش‌نیاز: علاقه به خواندن داستان. همراه داشتن دفتر تمرین ضروری است.</p>
+<p><em>مدرس: مدرس نمونه — س. رادمنش · سطح: متوسط · مدت: ۸ جلسه، هفته‌ای یک بار</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[از ساختار روایت تا صدای راوی؛ خوانش و تمرین نوشتن داستان کوتاه.]]></excerpt:encoded>
+		<wp:post_id>100</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[revayat-shenasi-adabiat]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[course]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="courses"><![CDATA[دوره‌ها و کارگاه‌های آموزشی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[حضوری]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۱۲ دی ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۱٬۲۰۰٬۰۰۰ تومان]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۲۴ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[کارگاه شعر آزاد]]></title>
+		<link>http://localhost/course/kargah-sher-azad</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=101</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>کارگاه با تمرین‌های کوتاه آغاز می‌شود و به بازنویسی جدی آثار اعضا می‌رسد. هر جلسه دو شعر از اعضا خوانده و درباره‌ی انتخاب‌های زبانی آن گفت‌وگو می‌شود.</p>
+<p><em>مدرس: مدرس نمونه — م. کیانی · سطح: مقدماتی · مدت: ۶ جلسه</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[تمرین فشرده نوشتن شعر آزاد با تمرکز بر تصویر، ایجاز و موسیقی درونی.]]></excerpt:encoded>
+		<wp:post_id>101</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[kargah-sher-azad]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[course]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="courses"><![CDATA[دوره‌ها و کارگاه‌های آموزشی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[حضوری]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۱۹ دی ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۸۵۰٬۰۰۰ تومان]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۱۸ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[سواد رسانه‌ای برای نوجوانان]]></title>
+		<link>http://localhost/course/savad-resanei-nojavanan</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=102</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>این دوره برای نوجوانان ۱۳ تا ۱۷ سال طراحی شده است. هر جلسه یک موقعیت واقعی از شبکه‌های اجتماعی را بررسی می‌کنیم و در پایان، هر شرکت‌کننده یک راهنمای کوتاه «چطور بررسی کنم؟» می‌سازد.</p>
+<p><em>مدرس: مدرس نمونه — ن. شریفی · سطح: مقدماتی · مدت: ۵ جلسه آنلاین</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[تشخیص خبر جعلی، شناخت تبلیغ پنهان و ساختن محتوای مسئولانه.]]></excerpt:encoded>
+		<wp:post_id>102</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[savad-resanei-nojavanan]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[course]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="courses"><![CDATA[دوره‌ها و کارگاه‌های آموزشی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[آنلاین]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۳۰ آذر ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[رایگان]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۶۰ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[عکاسی مستند شهری]]></title>
+		<link>http://localhost/course/akkasi-mostanad-shahri</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=103</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>دوره ترکیبی از جلسات نظری و گشت‌های عکاسی در محله است. در پایان، هر شرکت‌کننده یک مجموعه‌ی کوچک با توضیح تحریریه ارائه می‌دهد.</p>
+<p><em>مدرس: مدرس نمونه — ه. امیری · سطح: متوسط · مدت: ۷ جلسه + دو گشت عکاسی</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[روایت یک محله با تصویر؛ از انتخاب قاب تا ویرایش مجموعه.]]></excerpt:encoded>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[akkasi-mostanad-shahri]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[course]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="courses"><![CDATA[دوره‌ها و کارگاه‌های آموزشی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[حضوری]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۲۸ دی ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۱٬۵۰۰٬۰۰۰ تومان]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۱۶ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[نویسندگی خلاق]]></title>
+		<link>http://localhost/course/nevisandegi-khallagh</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=104</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>ساختار دوره بر تمرین روزانه استوار است. جلسات حضوری به کارگاه بازخورد اختصاص دارد و جلسات آنلاین به تحلیل نمونه‌ها.</p>
+<p><em>مدرس: مدرس نمونه — پ. مهربان · سطح: مقدماتی · مدت: ۱۰ جلسه (۶ آنلاین، ۴ حضوری)</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[از تمرین‌های آزادنویسی تا ساختن یک متن کامل و قابل انتشار.]]></excerpt:encoded>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[nevisandegi-khallagh]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[course]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="courses"><![CDATA[دوره‌ها و کارگاه‌های آموزشی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ترکیبی]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۷ دی ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۱٬۱۰۰٬۰۰۰ تومان]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۳۰ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[مبانی تدوین ویدیو]]></title>
+		<link>http://localhost/course/mabani-tadvin-video</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=105</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>دوره با نرم‌افزاری آزاد و قابل نصب روی رایانه شخصی برگزار می‌شود. تمرکز بر ساخت ویدیوی کوتاه مستند و روایی است.</p>
+<p><em>مدرس: مدرس نمونه — ک. نیکزاد · سطح: مقدماتی · مدت: ۶ جلسه آنلاین</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[ریتم، برش و روایت در ویدیوی کوتاه با نرم‌افزار آزاد.]]></excerpt:encoded>
+		<wp:post_id>105</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[mabani-tadvin-video]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[course]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="courses"><![CDATA[دوره‌ها و کارگاه‌های آموزشی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_mode]]></wp:meta_key>
+			<wp:meta_value><![CDATA[آنلاین]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۲۷ آذر ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۹۵۰٬۰۰۰ تومان]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۴۵ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[دورهمی اعضا: از ایده تا اجرا]]></title>
+		<link>http://localhost/event/doormehi-az-ide-ta-ejra</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=106</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>در این جلسه ایده‌های ثبت‌شده در سامانه بررسی می‌شوند و برای هر ایده‌ی پذیرفته‌شده یک تیم کوچک شکل می‌گیرد.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[جلسه‌ی ماهانه‌ی اعضا برای بررسی ایده‌های پیشنهادی و تقسیم کار.]]></excerpt:encoded>
+		<wp:post_id>106</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[doormehi-az-ide-ta-ejra]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[event]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="events"><![CDATA[اردوها و رویدادها]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_date]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۲۲ آذر ۱۴۰۵ ساعت ۱۸:۰۰]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[اتاق جلسات]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۲۵ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[شب شعر نوین]]></title>
+		<link>http://localhost/event/shab-sher-novin</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=107</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>شب شعر ماهانه‌ی کانون. ثبت‌نام برای خوانش آزاد است؛ زمان هر خوانش پنج دقیقه است.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[خوانش شعر اعضا در یک شب؛ با بخش ویژه‌ی شاعران تازه.]]></excerpt:encoded>
+		<wp:post_id>107</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[shab-sher-novin]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[event]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="events"><![CDATA[اردوها و رویدادها]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_date]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۲۵ آذر ۱۴۰۵ ساعت ۱۹:۰۰]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[سالن اصلی]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۶۰ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[کارگاه قصه‌گویی تصویری]]></title>
+		<link>http://localhost/event/kargah-ghesse-gooyi-tasviri</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=108</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>در یک روز کارگاهی، از ایده تا استوری‌برد پیش می‌رویم. شرکت‌کنندگان با کاغذ و مداد کار می‌کنند و در پایان روز، قصه‌های کوتاه گروهی خوانده می‌شود.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[ساختن یک قصه کوتاه از تصویر؛ مناسب علاقه‌مندان به کمیک و استوری‌برد.]]></excerpt:encoded>
+		<wp:post_id>108</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[kargah-ghesse-gooyi-tasviri]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[event]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="events"><![CDATA[اردوها و رویدادها]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_date]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۲۸ آذر ۱۴۰۵ ساعت ۱۰:۰۰]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[سالن کارگاه — طبقه دوم]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۲۰ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[نشست «رسانه و نسل تازه»]]></title>
+		<link>http://localhost/event/neshast-resane-va-nasl-taze</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=109</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>نشستی با حضور کارشناسان مهمان (نمونه) و مشارکت اعضا. بخش پایانی به پرسش‌های حاضران اختصاص دارد.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[گفت‌وگو درباره‌ی عادت‌های رسانه‌ای نوجوانان و نقش خانواده و مدرسه.]]></excerpt:encoded>
+		<wp:post_id>109</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[neshast-resane-va-nasl-taze]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[event]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="events"><![CDATA[اردوها و رویدادها]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_date]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۶ دی ۱۴۰۵ ساعت ۱۸:۰۰]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[سالن اصلی]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۸۰ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[اردوی یک‌روزه: یک روز در دل تاریخ]]></title>
+		<link>http://localhost/event/ordoo-yek-rooz-dar-tarikh</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=110</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>اردوی یک‌روزه با راهنمای آموزشی. برنامه شامل بازدید، کارگاه نوشتن مشاهده‌محور و ناهار گروهی است. جزئیات حمل‌ونقل پس از ثبت‌نام اعلام می‌شود.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[بازدید آموزشی از محوطه تاریخی و کارگاه نوشتن در فضای باز.]]></excerpt:encoded>
+		<wp:post_id>110</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[ordoo-yek-rooz-dar-tarikh]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[event]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="events"><![CDATA[اردوها و رویدادها]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_date]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۱۴ دی ۱۴۰۵ ساعت ۰۷:۰۰]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[حرکت از دفتر کانون]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۳۵ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[اردوی طبیعت‌گردی و نوشتن]]></title>
+		<link>http://localhost/event/ordoo-tabiatgardi-va-neveshtan</link>
+		<pubDate>Sat, 12 Dec 2026 16:01:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=111</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>مسیر کوتاه و آرام، با توقف‌های نوشتن. لطفاً کفش مناسب و دفتر همراه داشته باشید.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[پیاده‌روی سبک و تمرین نوشتن در طبیعت؛ مناسب همه سطوح.]]></excerpt:encoded>
+		<wp:post_id>111</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:01:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:01:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[ordoo-tabiatgardi-va-neveshtan]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[event]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="events"><![CDATA[اردوها و رویدادها]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_date]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۳ بهمن ۱۴۰۵ ساعت ۰۸:۰۰]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[خارج از شهر — نقطه حرکت اعلام می‌شود]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_capacity]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۳۰ نفر]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[مهارت‌آموزی: مبانی برنامه‌نویسی وب]]></title>
+		<link>http://localhost/job/moghadamati-barname-nevisi</link>
+		<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=112</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>برنامه شامل تمرین هفتگی و بازخورد فردی است. این فرصت نمونه است.</p>
+<p><em>مجموعه: آکادمی نمونه د · دورکاری</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[مسیر یادگیری سه‌ماهه با مربی؛ برای شروع از صفر.]]></excerpt:encoded>
+		<wp:post_id>112</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-08 00:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-08 00:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[moghadamati-barname-nevisi]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="opportunities"><![CDATA[فرصت‌های شغلی و مهارت‌آموزی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_job_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[مهارت‌آموزی]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[آنلاین]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۸ دی ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_demo]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[طراح گرافیک (دورکاری)]]></title>
+		<link>http://localhost/job/tarrah-grafik-doormooz</link>
+		<pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=113</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>همکاری پروژه‌ای با امکان تمدید. ارسال نمونه‌کار الزامی است. این آگهی نمونه است.</p>
+<p><em>مجموعه: استودیو نمونه ب · دورکاری</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[طراحی هویت بصری رویدادهای فرهنگی؛ تسلط بر نرم‌افزارهای برداری.]]></excerpt:encoded>
+		<wp:post_id>113</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-07 00:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-07 00:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[tarrah-grafik-doormooz]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="opportunities"><![CDATA[فرصت‌های شغلی و مهارت‌آموزی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_job_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[موقعیت شغلی]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[دورکاری]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۱۸ دی ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_demo]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[کارآموزی تحریریه]]></title>
+		<link>http://localhost/job/karmoozi-tahririyye</link>
+		<pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=114</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>وظایف: کمک به تدوین متن، هماهنگی مصاحبه و ویرایش اولیه. زمان کاری منعطف و حداقل سه روز در هفته.</p>
+<p>این آگهی نمونه است و برای نمایش ساختار اطلاعات منتشر شده؛ لینک درخواست واقعی ندارد.</p>
+<p><em>مجموعه: نشریه نمونه الف</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[همراهی در تولید محتوای فرهنگی؛ مناسب دانشجویان رشته‌های ادبیات و رسانه.]]></excerpt:encoded>
+		<wp:post_id>114</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-05 00:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-05 00:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[karmoozi-tahririyye]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="opportunities"><![CDATA[فرصت‌های شغلی و مهارت‌آموزی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_job_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[کارآموزی]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[تهران]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۱۳ دی ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_demo]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[داوطلب هماهنگی کارگاه نویسندگی]]></title>
+		<link>http://localhost/job/davtalab-kargah-nevisandegi</link>
+		<pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=115</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>حدود شش ساعت در هفته. آموزش اولیه ارائه می‌شود. این آگهی نمونه است.</p>
+<p><em>مجموعه: کانون نوین (نمونه)</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[هماهنگی جلسات، ثبت‌نام و پشتیبانی شرکت‌کنندگان در کارگاه‌ها.]]></excerpt:encoded>
+		<wp:post_id>115</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-02 00:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-02 00:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[davtalab-kargah-nevisandegi]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="opportunities"><![CDATA[فرصت‌های شغلی و مهارت‌آموزی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_job_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[داوطلبی]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[تهران]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۶ دی ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_demo]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[کارآموزی تدوین ویدیو]]></title>
+		<link>http://localhost/job/karmoozi-tadvin</link>
+		<pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=116</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>سه ماه، با امکان جذب. این آگهی نمونه است.</p>
+<p><em>مجموعه: واحد رسانه نمونه ج · دورکاری</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[تدوین ویدیوهای کوتاه فرهنگی؛ آشنایی با ریتم و زیرنویس.]]></excerpt:encoded>
+		<wp:post_id>116</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-28 00:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-28 00:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[karmoozi-tadvin]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="opportunities"><![CDATA[فرصت‌های شغلی و مهارت‌آموزی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_job_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[کارآموزی]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[دورکاری]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۳۰ آذر ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_demo]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[همکار تولید محتوای شبکه‌های اجتماعی]]></title>
+		<link>http://localhost/job/hamkar-tolid-mohtava</link>
+		<pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=117</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>نمونه‌ای از آگهی منقضی‌شده برای بررسی رفتار سامانه.</p>
+<p><em>مجموعه: مجموعه نمونه ه</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[این آگهی به پایان رسیده و در فهرست فعال نمایش داده نمی‌شود.]]></excerpt:encoded>
+		<wp:post_id>117</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-09 00:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-09 00:00:00]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[hamkar-tolid-mohtava]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="opportunities"><![CDATA[فرصت‌های شغلی و مهارت‌آموزی]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_job_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[موقعیت شغلی]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_location]]></wp:meta_key>
+			<wp:meta_value><![CDATA[تهران]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[۱۵ آذر ۱۴۰۵]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[novin_demo]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[راهنمای کوتاه ساخت ویدیوی فرهنگی]]></title>
+		<link>http://localhost/rahnama-sakht-mohtava-video</link>
+		<pubDate>Wed, 09 Dec 2026 19:15:49 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=118</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>یک ویدیوی سه‌دقیقه‌ای خوب با یک جمله‌ی روشن شروع می‌شود. پیش از ضبط، جمله را بنویسید و همه‌ی نماها را برای همان جمله انتخاب کنید.</p>
+<p>این متن نمونه است.</p>
+<p><em>نویسنده: تحریریه نمونه</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[از ایده تا انتشار؛ یک چک‌لیست ساده برای تیم‌های کوچک.]]></excerpt:encoded>
+		<wp:post_id>118</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 19:15:49]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 19:15:49]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[rahnama-sakht-mohtava-video]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="media-literacy"><![CDATA[سواد رسانه‌ای]]></category>
+	</item>
+	<item>
+		<title><![CDATA[نوشتن در طبیعت؛ چرا بیرون از اتاق بهتر می‌نویسیم؟]]></title>
+		<link>http://localhost/neveshtan-dar-tabiat</link>
+		<pubDate>Wed, 09 Dec 2026 19:15:49 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=119</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>تغییر مکان، توجه را از خود به جهان بیرون منتقل می‌کند. در کارگاه‌های بیرونی، متن‌ها کوتاه‌تر اما دقیق‌تر می‌شوند.</p>
+<p>این متن نمونه است.</p>
+<p><em>نویسنده: تحریریه نمونه</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[تجربه‌ی کارگاه نوشتن در فضای باز و آنچه از آن آموختیم.]]></excerpt:encoded>
+		<wp:post_id>119</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 19:15:49]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 19:15:49]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[neveshtan-dar-tabiat]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="arts"><![CDATA[هنر و ادبیات]]></category>
+	</item>
+	<item>
+		<title><![CDATA[هوش مصنوعی و آینده‌ی یادگیری]]></title>
+		<link>http://localhost/hoosh-masnooi-va-tahsil</link>
+		<pubDate>Wed, 09 Dec 2026 19:15:49 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=120</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>ابزارهای تولید متن و تصویر، سرعت تولید را بالا می‌برند؛ اما داوری درباره‌ی درستی و تناسب، همچنان انسانی است. مهارت پرسش‌گری مهم‌تر از پیش می‌شود.</p>
+<p>پیشنهاد ما: تمرین نوشتن بدون ابزار، در کنار تمرین استفاده‌ی مسئولانه از ابزار.</p>
+<p>این متن نمونه است.</p>
+<p><em>نویسنده: تحریریه نمونه</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[ابزارهای تازه چه چیزی را آسان می‌کنند و چه مهارتی را ضروری‌تر؟]]></excerpt:encoded>
+		<wp:post_id>120</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 19:15:49]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 19:15:49]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[hoosh-masnooi-va-tahsil]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="media-literacy"><![CDATA[سواد رسانه‌ای]]></category>
+	</item>
+	<item>
+		<title><![CDATA[کتاب‌خوانی گروهی؛ آیین یک تجربه مشترک]]></title>
+		<link>http://localhost/ketab-khani-gorouhi</link>
+		<pubDate>Wed, 09 Dec 2026 19:15:49 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=121</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>حلقه‌های کتاب‌خوانی وقتی دوام می‌آورند که هدف کوچک و روشن باشد: یک کتاب در ماه، یک جلسه‌ی دو ساعته، یک پرسش برای هر نفر.</p>
+<p>در این یادداشت، ساختار یک جلسه‌ی ساده پیشنهاد شده است.</p>
+<p>این متن نمونه است.</p>
+<p><em>نویسنده: تحریریه نمونه</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[گزارشی از یک حلقه کتاب‌خوانی که با چند نفر شروع شد و به یک عادت تبدیل شد.]]></excerpt:encoded>
+		<wp:post_id>121</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 19:15:49]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 19:15:49]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[ketab-khani-gorouhi]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="arts"><![CDATA[هنر و ادبیات]]></category>
+	</item>
+	<item>
+		<title><![CDATA[چگونه یک خبر را نقادانه بخوانیم؟]]></title>
+		<link>http://localhost/khanesh-entegadi-khabar</link>
+		<pubDate>Wed, 09 Dec 2026 19:15:49 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=122</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>پیش از بازنشر هر خبر، منبع، تاریخ، و انگیزه‌ی انتشار را بررسی کنید. تیتر را با متن مقایسه کنید و ببینید آیا عددها با منبع اصلی هم‌خوانی دارند.</p>
+<p>پرسش‌های کلیدی: چه کسی این را گفته؟ چه چیزی جا افتاده؟ چه کسی از این روایت سود می‌برد؟</p>
+<p>این متن نمونه است.</p>
+<p><em>نویسنده: تحریریه نمونه</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[پنج پرسش ساده که پیش از بازنشر یک خبر باید از خود بپرسیم.]]></excerpt:encoded>
+		<wp:post_id>122</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 19:15:49]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 19:15:49]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[khanesh-entegadi-khabar]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="media-literacy"><![CDATA[سواد رسانه‌ای]]></category>
+	</item>
+	<item>
+		<title><![CDATA[زبان تصویر در شعر امروز]]></title>
+		<link>http://localhost/zaban-tasvir-dar-sher</link>
+		<pubDate>Wed, 09 Dec 2026 19:15:49 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=123</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>شعر امروز بیش از هر چیز بر تصویر تکیه می‌کند؛ تصویری که خواننده را از توضیح بی‌نیاز می‌کند. در این یادداشت سه تمرین ساده برای تقویت نگاه تصویری پیشنهاد می‌شود.</p>
+<p>تمرین نخست: نوشتن ده سطر بدون صفت. تمرین دوم: توصیف یک شیء بدون نام بردن آن. تمرین سوم: بازنویسی یک خاطره فقط با صداها.</p>
+<p>این متن نمونه است و برای نمایش ساختار مجله منتشر شده است.</p>
+<p><em>نویسنده: تحریریه نمونه</em></p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[چرا تصویر، ستون اصلی شعر معاصر است و چگونه می‌توان آن را تمرین کرد؟]]></excerpt:encoded>
+		<wp:post_id>123</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 19:15:49]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 19:15:49]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[zaban-tasvir-dar-sher]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="arts"><![CDATA[هنر و ادبیات]]></category>
+	</item>
+	<item>
+		<title><![CDATA[درباره کانون نوین]]></title>
+		<link>http://localhost/page/about</link>
+		<pubDate>Wed, 09 Dec 2026 19:15:49 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=124</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>کانون نوین یک فضای فرهنگی و آموزشی مستقل است که در آن یادگیری، آفرینش هنری و تجربه‌ی مشترک در کنار هم قرار می‌گیرند.</p>
+<p>ما باور داریم که میراث فرهنگی، وقتی زنده می‌ماند که به زبان نسل تازه روایت شود. به همین دلیل برنامه‌های ما میان تاریخ و آینده حرکت می‌کنند: از کارگاه‌های ادبیات و سواد رسانه‌ای تا اردوهای آموزشی و فرصت‌های مهارت‌آموزی.</p>
+<p>این متن نمونه است و توسط مدیران سایت قابل ویرایش است.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>124</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 19:15:49]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 19:15:49]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title><![CDATA[شرایط و قواعد استفاده]]></title>
+		<link>http://localhost/page/terms</link>
+		<pubDate>Wed, 09 Dec 2026 19:15:49 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=125</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>استفاده از خدمات کانون نوین به معنای پذیرش این قواعد است.</p>
+<p>۱. اطلاعات حساب کاربری باید صحیح باشد.<br />۲. محتوای ارسالی کاربران نباید ناقض حقوق دیگران باشد.<br />۳. کانون نوین می‌تواند محتوای خلاف قواعد را منتشر نکند یا بردارد.<br />۴. ثبت‌نام در رویدادها مشروط به تأیید ظرفیت و بررسی مدیران است.</p>
+<p>این متن نمونه است و پیش از انتشار نهایی باید توسط مدیر بازبینی شود.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>125</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 19:15:49]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 19:15:49]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[terms]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title><![CDATA[سیاست حفظ حریم خصوصی]]></title>
+		<link>http://localhost/page/privacy</link>
+		<pubDate>Wed, 09 Dec 2026 19:15:49 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=126</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>ما تنها اطلاعاتی را جمع می‌کنیم که برای ارائه‌ی خدمات ضروری است: نام، نشانی رایانامه و اطلاعاتی که خودتان در پروفایل یا فرم‌ها وارد می‌کنید.</p>
+<p>اطلاعات خصوصی شما برای کاربران دیگر نمایش داده نمی‌شود. درخواست‌های ارسالی شما (ایده، اثر و همکاری) تنها برای مدیران کانون قابل مشاهده است.</p>
+<p>این متن نمونه است و پیش از انتشار نهایی باید توسط مدیر بازبینی شود.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>126</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 19:15:49]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 19:15:49]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[privacy]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title><![CDATA[تماس با ما]]></title>
+		<link>http://localhost/page/contact</link>
+		<pubDate>Sat, 12 Dec 2026 16:02:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=127</guid>
+		<description></description>
+		<content:encoded><![CDATA[<h2>در تماس باشیم</h2>
+<p>برای ثبت‌نام در دوره‌ها، هماهنگی رویدادها یا پیشنهاد همکاری می‌توانید با کانون نوین در تماس باشید.</p>
+<p>نشانی، تلفن و رایانامهٔ کانون را مدیر سایت در «نمایش ← سفارشی‌سازی ← اطلاعات کانون نوین» وارد می‌کند؛ تا آن زمان این بخش خالی می‌ماند.</p>
+<p>پیشنهاد می‌کنیم پیش از تماس، صفحهٔ «پرسش‌های متداول» را ببینید.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>127</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:02:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:02:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[contact]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title><![CDATA[همکاری با ما]]></title>
+		<link>http://localhost/page/participation</link>
+		<pubDate>Sat, 12 Dec 2026 16:02:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=128</guid>
+		<description></description>
+		<content:encoded><![CDATA[<h2>بخشی از نوین باش</h2>
+<p>کانون نوین با ایده‌ها و اثرهای اعضا ساخته می‌شود. اگر در نوشتن، عکاسی، طراحی، تدریس یا برگزاری رویداد تجربه دارید، خوشحال می‌شویم بشناسیمتان.</p>
+<h3>راه‌های همکاری</h3>
+<p>• پیشنهاد برگزاری کارگاه یا رویداد<br />• همکاری در تولید محتوای مجله<br />• تدریس در دوره‌های آموزشی<br />• همکاری داوطلبانه در اجرای برنامه‌ها</p>
+<p>برای شروع، از صفحهٔ «تماس با ما» پیام بفرستید و زمینهٔ همکاری خود را کوتاه توضیح دهید.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>128</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:02:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:02:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[participation]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title><![CDATA[ارسال ایده]]></title>
+		<link>http://localhost/page/submit-idea</link>
+		<pubDate>Sat, 12 Dec 2026 16:02:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=129</guid>
+		<description></description>
+		<content:encoded><![CDATA[<h2>ایدهٔ خود را با ما در میان بگذارید</h2>
+<p>ایدهٔ رویداد، کارگاه یا پروژهٔ فرهنگی خود را بنویسید: موضوع، مخاطب و نتیجه‌ای که انتظار دارید.</p>
+<p>ایده‌های رسیده در کانون بررسی می‌شوند و در صورت تناسب با برنامهٔ فصل، برای گفت‌وگوی بیشتر با شما تماس گرفته می‌شود.</p>
+<p>برای ارسال ایده از صفحهٔ «تماس با ما» پیام بفرستید.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>129</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:02:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:02:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[submit-idea]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title><![CDATA[ارسال اثر]]></title>
+		<link>http://localhost/page/submit-work</link>
+		<pubDate>Sat, 12 Dec 2026 16:02:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=130</guid>
+		<description></description>
+		<content:encoded><![CDATA[<h2>اثر خود را برای انتشار بفرستید</h2>
+<p>نوشته، شعر، عکس یا طرح خود را برای بررسی به کانون نوین بفرستید. آثار پذیرفته‌شده در مجلهٔ نوین یا نمایشگاه‌های کانون منتشر می‌شوند.</p>
+<p>در پیام خود نام، زمینهٔ اثر و توضیح کوتاهی دربارهٔ آن را بنویسید.</p>
+<p>برای ارسال اثر از صفحهٔ «تماس با ما» پیام بفرستید.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>130</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:02:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:02:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[submit-work]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title><![CDATA[پرسش‌های متداول]]></title>
+		<link>http://localhost/page/faq</link>
+		<pubDate>Sat, 12 Dec 2026 16:02:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=131</guid>
+		<description></description>
+		<content:encoded><![CDATA[<h3>عضویت در کانون نوین چگونه است؟</h3>
+<p>با ساختن حساب کاربری در همین سایت عضو می‌شوید. برای برخی برنامه‌ها ممکن است تأیید مدیر لازم باشد.</p>
+<h3>آیا دوره‌ها آنلاین هم برگزار می‌شوند؟</h3>
+<p>بله. هر دوره در صفحه‌ی خود شیوه‌ی برگزاری (حضوری، آنلاین یا ترکیبی) را مشخص کرده است.</p>
+<h3>اگر رویدادی پر شود چه می‌شود؟</h3>
+<p>در صورت تکمیل ظرفیت، ثبت‌نام شما در فهرست انتظار قرار می‌گیرد و در صورت آزاد شدن ظرفیت اطلاع داده می‌شود.</p>
+<h3>آیا می‌توانم اثر خودم را منتشر کنم؟</h3>
+<p>بله، از مسیر «ارسال اثر» می‌توانید اثر خود را ثبت کنید. آثار پس از بررسی مدیران منتشر می‌شوند.</p>
+<h3>اطلاعات تماس کانون کجاست؟</h3>
+<p>اطلاعات تماس رسمی پس از تأیید توسط مدیر در بخش تماس و پاورقی سایت نمایش داده می‌شود.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>131</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:02:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:02:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[faq]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title><![CDATA[مجله]]></title>
+		<link>http://localhost/page/magazine</link>
+		<pubDate>Sat, 12 Dec 2026 16:02:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=132</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>132</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:02:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:02:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[magazine]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title><![CDATA[تجربهٔ سینمایی]]></title>
+		<link>http://localhost/page/intro</link>
+		<pubDate>Sat, 12 Dec 2026 16:02:16 GMT</pubDate>
+		<dc:creator><![CDATA[novin-admin]]></dc:creator>
+		<guid isPermaLink="false">http://localhost/?p=133</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>133</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 16:02:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 16:02:16]]></wp:post_date_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[intro]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[templates/intro.php]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+</channel>
+</rss>
