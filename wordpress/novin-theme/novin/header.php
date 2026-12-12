@@ -60,6 +60,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 		</nav>
 
 		<div class="header-actions">
+			<?php if ( function_exists( 'novin_members_header_link' ) ) : ?>
+				<?php novin_members_header_link(); ?>
+			<?php endif; ?>
 			<a class="btn btn--gold" href="<?php echo esc_url( home_url( '/intro/' ) ); ?>">
 				<?php esc_html_e( 'تجربهٔ سینمایی', 'novin' ); ?>
 			</a>

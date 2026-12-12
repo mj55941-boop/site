@@ -1,0 +1,148 @@
+/* کانون نوین — حساب اعضا و ثبت‌نام دوره
+   استایل‌ها با متغیرهای قالب هماهنگ‌اند و در نبود آن‌ها مقدار جای‌گزین دارند. */
+
+.novin-members {
+  margin: 1.75rem 0;
+  padding: 1.6rem;
+  border: 1px solid var(--sand-200, #ebe0cb);
+  border-radius: var(--radius, 1.25rem);
+  background: #fff;
+  color: var(--ink, #1b1d21);
+}
+
+.novin-members__title {
+  margin: 0 0 0.6rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--navy-900, #08152c);
+}
+
+.novin-members__title--sm { margin-top: 1.9rem; font-size: 1.05rem; }
+
+.novin-members p { margin: 0 0 0.9rem; font-size: 0.95rem; line-height: 1.9; }
+
+.novin-members__sub { color: rgba(27, 29, 33, 0.65); }
+
+.novin-members__hint {
+  display: block;
+  font-size: 0.78rem;
+  color: rgba(27, 29, 33, 0.55);
+}
+
+.novin-members__alt { margin: 0.35rem 0 0; font-size: 0.85rem; color: rgba(27, 29, 33, 0.6); }
+.novin-members__alt a,
+.novin-members__link { color: var(--gold-600, #8c6b22); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+.novin-members__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.4rem;
+}
+
+/* فرم‌ها ------------------------------------------------------------- */
+.novin-members-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0 1rem;
+  margin-top: 0.4rem;
+}
+
+@media (min-width: 620px) {
+  .novin-members-form { grid-template-columns: 1fr 1fr; }
+}
+
+.novin-members-form .form-field { margin-bottom: 0.9rem; }
+.novin-members-form .form-field--full { grid-column: 1 / -1; }
+.novin-members-form .btn { width: 100%; }
+
+.novin-members-hp {
+  position: absolute;
+  inset-inline-start: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.novin-members-inline { display: inline; margin: 0; }
+
+.novin-members-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 0.82rem;
+  color: #9b2c24;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* پیام‌ها ------------------------------------------------------------ */
+.novin-members-notice {
+  margin-bottom: 1.1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid;
+  border-radius: 0.8rem;
+  font-size: 0.87rem;
+  line-height: 1.8;
+}
+
+.novin-members-notice--success { background: #e9f5ee; border-color: #bfe3cd; color: #1b6340; }
+.novin-members-notice--error { background: #fdeceb; border-color: #f5c9c5; color: #9b2c24; }
+
+/* وضعیت‌ها ---------------------------------------------------------- */
+.novin-badge {
+  display: inline-block;
+  padding: 0.15rem 0.65rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.novin-badge--pending { background: #fdf3dd; border-color: #f0dca8; color: #6f4a12; }
+.novin-badge--approved { background: #e9f5ee; border-color: #bfe3cd; color: #1b6340; }
+.novin-badge--rejected { background: #fdeceb; border-color: #f5c9c5; color: #9b2c24; }
+
+/* جدول ثبت‌نام‌ها ---------------------------------------------------- */
+.novin-members-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.novin-members-table th,
+.novin-members-table td {
+  padding: 0.7rem 0.5rem;
+  border-bottom: 1px solid var(--sand-200, #ebe0cb);
+  text-align: start;
+  vertical-align: middle;
+}
+
+.novin-members-table th { font-size: 0.78rem; font-weight: 700; color: var(--sand-500, #96835f); }
+.novin-members-table a { color: var(--navy-800, #0c1f3d); font-weight: 700; }
+.novin-members-table a:hover { color: var(--gold-600, #8c6b22); }
+
+/* پنل ثبت‌نام دوره --------------------------------------------------- */
+.novin-members-reg { scroll-margin-top: 6rem; }
+.novin-members-reg__seats { font-size: 0.87rem; color: rgba(27, 29, 33, 0.65); }
+.novin-members-reg__state { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.novin-members-reg__actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+/* پیشخوان وردپرس ----------------------------------------------------- */
+.novin-status {
+  display: inline-block;
+  padding: 0.1rem 0.55rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.novin-status--pending { background: #fdf3dd; border-color: #f0dca8; color: #6f4a12; }
+.novin-status--approved { background: #e9f5ee; border-color: #bfe3cd; color: #1b6340; }
+.novin-status--rejected { background: #fdeceb; border-color: #f5c9c5; color: #9b2c24; }

@@ -41,7 +41,11 @@ while ( have_posts() ) :
 				<?php the_content(); ?>
 			</div>
 
-			<?php if ( in_array( $novin_type, array( 'course', 'event', 'job' ), true ) ) : ?>
+			<?php if ( 'course' === $novin_type && function_exists( 'novin_members_course_panel' ) ) : ?>
+				<?php novin_members_course_panel( get_the_ID() ); ?>
+			<?php endif; ?>
+
+			<?php if ( in_array( $novin_type, array( 'course', 'event', 'job' ), true ) && ! ( 'course' === $novin_type && function_exists( 'novin_members_course_panel' ) ) ) : ?>
 				<div class="cta-panel" style="margin-top:2.5rem">
 					<h2 style="font-size:1.25rem"><?php esc_html_e( 'علاقه‌مند هستید؟', 'novin' ); ?></h2>
 					<p><?php esc_html_e( 'برای هماهنگی ثبت‌نام یا دریافت اطلاعات بیشتر با ما در تماس باشید.', 'novin' ); ?></p>
