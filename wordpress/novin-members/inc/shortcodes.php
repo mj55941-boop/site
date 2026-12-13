@@ -19,6 +19,10 @@ function novin_members_notice_map() {
 		'welcome'      => array( 'success', __( 'حساب شما ساخته شد؛ خوش آمدید.', 'novin-members' ) ),
 		'login_failed' => array( 'error', __( 'رایانامه یا گذرواژه درست نیست.', 'novin-members' ) ),
 		'saved'        => array( 'success', __( 'مشخصات شما به‌روزرسانی شد.', 'novin-members' ) ),
+		'sent'         => array( 'success', __( 'اگر این رایانامه در سایت ثبت شده باشد، پیوند تعیین گذرواژهٔ تازه برایتان فرستاده شد.', 'novin-members' ) ),
+		'throttled'    => array( 'error', __( 'چندی پیش پیوند بازیابی فرستاده شده است؛ یک دقیقه بعد دوباره تلاش کنید.', 'novin-members' ) ),
+		'reset_ok'     => array( 'success', __( 'گذرواژهٔ شما تغییر کرد؛ اکنون با گذرواژهٔ تازه وارد شوید.', 'novin-members' ) ),
+		'bad_key'      => array( 'error', __( 'پیوند بازیابی گذرواژه معتبر نیست یا منقضی شده است؛ دوباره درخواست دهید.', 'novin-members' ) ),
 	);
 }
 
@@ -277,6 +281,10 @@ function novin_members_login_shortcode() {
 	</form>
 
 	<p class="novin-members__alt">
+		<a href="<?php echo esc_url( novin_members_lost_password_url() ); ?>"><?php esc_html_e( 'گذرواژه را فراموش کرده‌اید؟', 'novin-members' ); ?></a>
+	</p>
+
+	<p class="novin-members__alt">
 		<?php esc_html_e( 'حساب ندارید؟', 'novin-members' ); ?>
 		<a href="<?php echo esc_url( novin_members_register_url() ); ?>"><?php esc_html_e( 'عضو شوید', 'novin-members' ); ?></a>
 	</p>
@@ -284,6 +292,118 @@ function novin_members_login_shortcode() {
 	return novin_members_box( ob_get_clean() );
 }
 add_shortcode( 'novin_login', 'novin_members_login_shortcode' );
+
+/**
+ * [novin_lost_password]
+ *
+ * @return string
+ */
+function novin_members_lost_password_shortcode() {
+	ob_start();
+	novin_members_notices();
+	?>
+	<h2 class="novin-members__title"><?php esc_html_e( 'بازیابی گذرواژه', 'novin-members' ); ?></h2>
+	<p><?php esc_html_e( 'نشانی رایانامهٔ حساب خود را بنویسید تا پیوند تعیین گذرواژهٔ تازه برایتان فرستاده شود.', 'novin-members' ); ?></p>
+
+	<form class="novin-members-form" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+		<input type="hidden" name="action" value="novin_lost_password" />
+		<?php wp_nonce_field( 'novin_members_lost_password', 'novin_nonce' ); ?>
+
+		<?php
+		novin_members_field(
+			array(
+				'name'         => 'novin_email',
+				'label'        => __( 'رایانامه', 'novin-members' ),
+				'type'         => 'email',
+				'required'     => true,
+				'autocomplete' => 'email',
+				'full'         => true,
+			)
+		);
+		?>
+
+		<div class="form-field form-field--full">
+			<button class="btn btn--navy btn--lg" type="submit"><?php esc_html_e( 'فرستادن پیوند بازیابی', 'novin-members' ); ?></button>
+		</div>
+	</form>
+
+	<p class="novin-members__alt">
+		<a href="<?php echo esc_url( novin_members_login_url() ); ?>"><?php esc_html_e( 'بازگشت به ورود', 'novin-members' ); ?></a>
+	</p>
+	<?php
+	return novin_members_box( ob_get_clean() );
+}
+add_shortcode( 'novin_lost_password', 'novin_members_lost_password_shortcode' );
+
+/**
+ * [novin_reset_password]
+ *
+ * @return string
+ */
+function novin_members_reset_password_shortcode() {
+	$user = novin_members_reset_user();
+	$key  = isset( $_GET['key'] ) ? (string) wp_unslash( $_GET['key'] ) : '';
+
+	ob_start();
+	novin_members_notices();
+
+	if ( ! $user ) {
+		?>
+		<h2 class="novin-members__title"><?php esc_html_e( 'تعیین گذرواژهٔ تازه', 'novin-members' ); ?></h2>
+		<p><?php esc_html_e( 'این پیوند بازیابی معتبر نیست یا منقضی شده است.', 'novin-members' ); ?></p>
+		<p><a class="btn btn--navy" href="<?php echo esc_url( novin_members_lost_password_url() ); ?>"><?php esc_html_e( 'درخواست پیوند تازه', 'novin-members' ); ?></a></p>
+		<?php
+		return novin_members_box( ob_get_clean() );
+	}
+	?>
+	<h2 class="novin-members__title"><?php esc_html_e( 'تعیین گذرواژهٔ تازه', 'novin-members' ); ?></h2>
+	<p>
+		<?php
+		printf(
+			/* translators: 1: نام عضو، 2: رایانامه */
+			esc_html__( '%1$s گرامی، گذرواژهٔ تازه‌ای برای حساب %2$s بنویسید.', 'novin-members' ),
+			esc_html( $user->display_name ),
+			esc_html( $user->user_email )
+		);
+		?>
+	</p>
+
+	<form class="novin-members-form" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+		<input type="hidden" name="action" value="novin_reset_password" />
+		<input type="hidden" name="novin_login" value="<?php echo esc_attr( $user->user_login ); ?>" />
+		<input type="hidden" name="novin_key" value="<?php echo esc_attr( $key ); ?>" />
+		<?php wp_nonce_field( 'novin_members_reset_password', 'novin_nonce' ); ?>
+
+		<?php
+		novin_members_field(
+			array(
+				'name'         => 'novin_pass',
+				'label'        => __( 'گذرواژهٔ تازه', 'novin-members' ),
+				'type'         => 'password',
+				'required'     => true,
+				'autocomplete' => 'new-password',
+				'hint'         => __( 'دست‌کم ۸ نویسه.', 'novin-members' ),
+			)
+		);
+		novin_members_field(
+			array(
+				'name'         => 'novin_pass2',
+				'label'        => __( 'تکرار گذرواژهٔ تازه', 'novin-members' ),
+				'type'         => 'password',
+				'required'     => true,
+				'autocomplete' => 'new-password',
+			)
+		);
+		?>
+
+		<div class="form-field form-field--full">
+			<button class="btn btn--navy btn--lg" type="submit"><?php esc_html_e( 'ذخیرهٔ گذرواژهٔ تازه', 'novin-members' ); ?></button>
+		</div>
+	</form>
+	<?php
+	return novin_members_box( ob_get_clean() );
+}
+add_shortcode( 'novin_reset_password', 'novin_members_reset_password_shortcode' );
 
 /**
  * جدول ثبت‌نام‌های یک عضو.

@@ -238,6 +238,8 @@ function novin_members_create_registration( $user_id, $course_id, $notes = '' ) 
 	update_post_meta( $registration_id, 'novin_status', 'pending' );
 	update_post_meta( $registration_id, 'novin_notes', sanitize_textarea_field( $notes ) );
 
+	novin_members_notify_new_registration( $registration_id );
+
 	return (int) $registration_id;
 }
 
@@ -448,7 +450,9 @@ function novin_members_registration_meta_box( $post ) {
 			esc_html( $label )
 		);
 	}
-	echo '</select></td></tr>';
+	echo '</select>';
+	echo '<p class="description">' . esc_html__( 'با تغییر وضعیت به «تأییدشده» یا «ردشده»، نتیجه به رایانامهٔ عضو فرستاده می‌شود.', 'novin-members' ) . '</p>';
+	echo '</td></tr>';
 
 	echo '<tr><th scope="row">' . esc_html__( 'یادداشت عضو', 'novin-members' ) . '</th><td>';
 	echo $notes ? '<p>' . esc_html( $notes ) . '</p>' : '—';
@@ -475,9 +479,14 @@ function novin_members_save_registration( $post_id ) {
 
 	$status   = isset( $_POST['novin_status'] ) ? sanitize_key( wp_unslash( $_POST['novin_status'] ) ) : '';
 	$statuses = novin_members_statuses();
+	$previous = novin_members_status( $post_id );
 
 	if ( isset( $statuses[ $status ] ) ) {
 		update_post_meta( $post_id, 'novin_status', $status );
+
+		if ( $status !== $previous ) {
+			novin_members_notify_status_change( $post_id, $status );
+		}
 	}
 }
 add_action( 'save_post_novin_registration', 'novin_members_save_registration' );

@@ -3,7 +3,7 @@
  * Plugin Name: کانون نوین — حساب اعضا و ثبت‌نام دوره
  * Plugin URI: https://example.com/
  * Description: عضویت اعضا، ورود، پیشخوان حساب کاربری و ثبت‌نام آنلاین در دوره‌ها؛ درخواست‌ها در پیشخوان وردپرس بررسی می‌شوند.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Author: کانون نوین
  * Text Domain: novin-members
  * Requires at least: 6.0
@@ -14,11 +14,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NOVIN_MEMBERS_VERSION', '1.0.0' );
+define( 'NOVIN_MEMBERS_VERSION', '1.1.0' );
 define( 'NOVIN_MEMBERS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'NOVIN_MEMBERS_URL', plugin_dir_url( __FILE__ ) );
 
 require NOVIN_MEMBERS_DIR . 'inc/users.php';
+require NOVIN_MEMBERS_DIR . 'inc/emails.php';
+require NOVIN_MEMBERS_DIR . 'inc/password.php';
 require NOVIN_MEMBERS_DIR . 'inc/registrations.php';
 require NOVIN_MEMBERS_DIR . 'inc/shortcodes.php';
 require NOVIN_MEMBERS_DIR . 'inc/integrations.php';

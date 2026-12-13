@@ -59,7 +59,7 @@ function novin_members_add_role() {
 /**
  * نشانی یکی از برگه‌های افزونه.
  *
- * @param string $key      کلید برگه (register|login|account).
+ * @param string $key      کلید برگه (register|login|account|lostpassword|resetpass).
  * @param string $fallback نشانی جای‌گزین.
  * @return string
  */
@@ -89,6 +89,14 @@ function novin_members_login_url() {
 
 function novin_members_register_url() {
 	return novin_members_page_url( 'register' );
+}
+
+function novin_members_lost_password_url() {
+	return novin_members_page_url( 'lostpassword' );
+}
+
+function novin_members_reset_password_url() {
+	return novin_members_page_url( 'resetpass' );
 }
 
 /**
@@ -228,7 +236,11 @@ function novin_members_handle_login() {
 
 	$email  = isset( $_POST['novin_email'] ) ? sanitize_email( wp_unslash( $_POST['novin_email'] ) ) : '';
 	$pass   = isset( $_POST['novin_pass'] ) ? (string) wp_unslash( $_POST['novin_pass'] ) : '';
-	$target = isset( $_POST['redirect_to'] ) ? wp_validate_redirect( esc_url_raw( wp_unslash( $_POST['redirect_to'] ) ), novin_members_account_url() ) : novin_members_account_url();
+	$target = isset( $_POST['redirect_to'] ) ? wp_validate_redirect( esc_url_raw( wp_unslash( $_POST['redirect_to'] ) ), '' ) : '';
+
+	if ( ! $target ) {
+		$target = novin_members_account_url();
+	}
 
 	if ( ! $email || '' === $pass ) {
 		novin_members_redirect( $back, array( 'novin_notice' => 'login_failed' ) );
